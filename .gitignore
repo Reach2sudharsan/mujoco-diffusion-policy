@@ -1,3 +1,4 @@
 src/ppo_tensorboard 
 src/ppo_tensorboard/__pycache__
 src/ppo_pendulum.zip
+src/diffusion_results

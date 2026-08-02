@@ -1,7 +1,7 @@
 from stable_baselines3 import PPO
 import gymnasium as gym
 
-model = PPO.load("ppo_pendulum")
+model = PPO.load("diffusion_results/ppo_pendulum")
 env = gym.make("InvertedPendulum-v5", render_mode="human")
 obs, info = env.reset()
 
